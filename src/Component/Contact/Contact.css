@@ -1,0 +1,368 @@
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f5; /* Soft light background */
+  color: #333;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Section container */
+.contact-section {
+  position: relative;
+  padding: 2rem 1rem 4rem;
+  overflow: hidden;
+  background: #fff8f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Mandala decorations */
+.mandala-decoration {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: url('https://via.placeholder.com/150/ee8d72/fff?text=Mandala') no-repeat center/contain;
+  opacity: 0.25;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.mandala-left {
+  top: 5%;
+  left: 3%;
+  transform: rotate(25deg);
+}
+
+.mandala-right {
+  bottom: 10%;
+  right: 5%;
+  transform: rotate(-20deg);
+}
+
+/* Main container - split left and right */
+.contact-container {
+  position: relative;
+  max-width: 1100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+  z-index: 5;
+  flex-wrap: wrap;
+}
+
+/* Left side */
+.contact-left {
+  flex: 1 1 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Brand title */
+.brand-title {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ea7a58;
+  margin-bottom: 2rem;
+  user-select: none;
+}
+
+.brand-v {
+  color: #e05126;
+  font-style: italic;
+}
+
+/* Intro card */
+.intro-card {
+  background: #fff4f0;
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  box-shadow:
+    12px 12px 24px rgba(0,0,0,0.05),
+    -8px -8px 16px rgba(255,255,255,0.8);
+  color: #5a4840;
+  font-family: 'Georgia', serif;
+  font-weight: 500;
+  line-height: 1.5;
+  user-select: none;
+  max-width: 420px;
+  position: relative;
+}
+
+/* Message icons container */
+.message-icons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.icon-bubble {
+  width: 36px;
+  height: 36px;
+  font-size: 1.2rem;
+  background: #e67e56;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+  transition: background 0.3s ease;
+  cursor: default;
+}
+
+.icon-bubble.whatsapp:hover {
+  background: #25d366;
+}
+
+.icon-bubble.phone:hover {
+  background: #0a74da;
+}
+
+.icon-bubble.email:hover {
+  background: #d44638;
+}
+
+/* Intro text */
+.intro-text {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #4a3f36;
+}
+
+.intro-text.highlight {
+  font-weight: 600;
+  color: #ea7a58;
+  font-style: italic;
+}
+
+/* Right side */
+.contact-right {
+  flex: 1 1 450px;
+  background: #fff4f0;
+  border-radius: 20px;
+  padding: 3rem 2.5rem;
+  box-shadow:
+    12px 12px 24px rgba(0,0,0,0.05),
+    -8px -8px 16px rgba(255,255,255,0.8);
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Form card title and subtitle */
+.form-title {
+  font-family: 'Georgia', serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #ea7a58;
+  margin-bottom: 0.5rem;
+  user-select: none;
+}
+
+.form-subtitle {
+  color: #5a4840;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+/* Form styles */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 2px solid #e8d7cc;
+  background: #fff4f0;
+  color: #5a4840;
+  box-shadow:
+    inset 3px 3px 6px #f5d8ce,
+    inset -3px -3px 6px #ffefe8;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ea7a58;
+  box-shadow:
+    inset 4px 4px 8px #f4b19a,
+    inset -4px -4px 8px #ffbfa3;
+  outline: none;
+}
+
+.submit-btn {
+  padding: 1rem 0;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: #ea7a58;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 2px 6px 10px rgba(230, 122, 86, 0.7);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.submit-btn:hover {
+  background: #e05126;
+  box-shadow: 3px 8px 14px rgba(224, 81, 38, 0.8);
+}
+
+/* Contact info below the form */
+.contact-info {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  font-family: 'Georgia', serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #ea7a58;
+  user-select: text;
+}
+
+.contact-info a {
+  color: #ea7a58;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #e05126;
+}
+
+.divider {
+  color: #e05126;
+  user-select: none;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 90vw;
+    padding-bottom: 3rem;
+  }
+
+  .contact-left,
+  .contact-right {
+    flex-basis: auto;
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .contact-info {
+    justify-content: center;
+  }
+}
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f4fa; /* Soft light blue background */
+  color: #22304e; /* Dark navy text */
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Section container */
+.contact-section {
+  position: relative;
+  padding: 2rem 1rem 4rem;
+  overflow: hidden;
+  background: #f0f4fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Mandala decorations */
+.mandala-decoration {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: url('https://via.placeholder.com/150/375a7f/fff?text=Mandala') no-repeat center/contain;
+  opacity: 0.15;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.mandala-left {
+  top: 5%;
+  left: 3%;
+  transform: rotate(25deg);
+}
+
+.mandala-right {
+  bottom: 10%;
+  right: 5%;
+  transform: rotate(-20deg);
+}
+
+/* Main container - split left and right */
+.contact-container {
+  position: relative;
+  max-width: 1100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+  z-index: 5;
+  flex-wrap: wrap;
+}
+
+/* Left side */
+.contact-left {
+  flex: 1 1 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Brand title */
+.brand-title {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #345678; /* muted navy blue */
+  margin-bottom: 2rem;
+  user-select: none;
+}
+
+.brand-v {
+  color: #2a4476; /* stronger blue accent */
+  font-style: italic;
+}

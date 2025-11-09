@@ -1,0 +1,223 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif; /* Modern, clean font */
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9; /* Light background for contrast */
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+  backdrop-filter: blur(10px); /* Glassmorphism effect */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-left .navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c3e50; /* Dark blue-gray */
+}
+
+.navbar-center {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #34495e;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #e74c3c; /* Accent color on hover */
+}
+
+.navbar-right .talk-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.talk-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+}
+
+/* Hero Section Styles */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px; /* Account for fixed navbar */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Beautiful gradient background */
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  padding: 2rem;
+  gap: 4rem;
+}
+
+/* Left Side - Mandala and Logo */
+.hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.mandala-background {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #f39c12 20%, #e67e22 40%, #d35400 60%, #a04000 80%, #6c3483 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  animation: rotate 20s linear infinite; /* Subtle rotation animation */
+}
+
+.mandala-pattern {
+  width: 200px;
+  height: 200px;
+  background: repeating-conic-gradient(from 0deg, #fff 0deg 30deg, transparent 30deg 60deg);
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.logo-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.brand-logo {
+  font-size: 4rem;
+  font-weight: 900;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.brand-v {
+  color: #f39c12; /* Accent color for 'V' */
+}
+
+/* Right Side - Content */
+.hero-right {
+  flex: 1;
+  color: white;
+  max-width: 500px;
+}
+
+.tagline-box {
+  margin-bottom: 2rem;
+}
+
+.tagline {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.services-links {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.service-link {
+  text-decoration: none;
+  color: #f39c12;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.service-link:hover {
+  color: white;
+}
+
+.dot-separator {
+  color: #f39c12;
+  font-size: 1.5rem;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Bottom Decoration */
+.hero-bottom-decoration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  clip-path: polygon(0 100%, 100% 0, 100% 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .navbar-center {
+    display: none; /* Hide center links on mobile, or use a hamburger menu if needed */
+  }
+
+  .brand-logo {
+    font-size: 3rem;
+  }
+
+  .tagline {
+    font-size: 2rem;
+  }
+
+  .mandala-background {
+    width: 250px;
+    height: 250px;
+  }
+}

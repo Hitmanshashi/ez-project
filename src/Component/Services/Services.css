@@ -1,0 +1,171 @@
+/* Background & Container */
+.services-section {
+  min-height: 100vh;
+  background: linear-gradient(rgb(206, 206, 236), blue);
+  /* Light textured background from Transparent Textures */
+  padding: 3rem 2rem;
+  font-family: 'Georgia', serif;
+  color: #222;
+  position: relative;
+}
+
+/* Header */
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-family: 'Times New Roman', serif;
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  color: #404040;
+}
+
+.brand-title {
+  user-select: none;
+}
+
+.menu-icon {
+  cursor: pointer;
+  font-size: 1.5rem;
+  user-select: none;
+}
+
+/* Title with underline brush effect */
+.services-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 400;
+  max-width: 820px;
+  margin: 0 auto 4rem;
+  position: relative;
+  line-height: 1.4;
+}
+
+.underline {
+  width: 240px;
+  height: 10px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' height='10' width='240'><line x1='0' y1='5' x2='240' y2='5' style='stroke:%23193234;stroke-width:10;stroke-linecap:round;stroke-opacity:0.85'/></svg>") no-repeat center center;
+  background-size: contain;
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+}
+
+/* Cards Container */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: nowrap;
+}
+
+/* Polaroid Card Styling */
+.polaroid-card {
+  background: white;
+  box-shadow: 5px 8px 12px rgba(0,0,0,0.15);
+  border: 7px solid white;
+  width: 280px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  font-family: Georgia, serif;
+}
+
+.polaroid-card:hover {
+  box-shadow: 10px 15px 25px rgba(0,0,0,0.25);
+  transform: translateY(-8px) rotate(-1deg);
+}
+
+/* Tape Styles */
+.tape {
+  width: 70px;
+  height: 20px;
+  background: #d9d2c4;
+  position: absolute;
+  top: -18px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  border-radius: 2px;
+  transform: rotate(-6deg);
+  opacity: 0.85;
+}
+
+.tape-left {
+  left: 10px;
+}
+
+.tape-right {
+  right: 10px;
+  transform: rotate(6deg);
+}
+
+/* Image inside Polaroid */
+.polaroid-image {
+  width: 100%;
+  display: block;
+  border-radius: 2px;
+  object-fit: cover;
+  height: 320px;
+}
+
+/* Caption under image */
+.polaroid-caption {
+  text-align: center;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem 1rem;
+  color: #444;
+}
+
+/* Decorative Footer: stiped lace border */
+.decorative-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  background: repeating-linear-gradient(
+    90deg,
+    #f6c5bb,
+    #f6c5bb 10px,
+    #f2a998 10px,
+    #f2a998 20px
+  );
+  clip-path: polygon(
+    0 100%, 10% 70%, 20% 100%, 30% 70%,
+    40% 100%, 50% 70%, 60% 100%, 70% 70%,
+    80% 100%, 90% 70%, 100% 100%, 100% 100%, 0 100%
+  );
+  z-index: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1000px) {
+  .cards-container {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .polaroid-card {
+    width: 220px;
+  }
+  .polaroid-image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-title {
+    font-size: 1.5rem;
+    max-width: 320px;
+  }
+  .cards-container {
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  .polaroid-card {
+    width: 180px;
+  }
+  .polaroid-image {
+    height: 210px;
+  }
+}
